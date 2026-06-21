@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test   from 'node:test';
-import {EOL}  from 'os';
+import {EOL}  from 'node:os';
 import {
     NULL        ,  UNDEFINED            ,
     TRUE        ,  FALSE                ,

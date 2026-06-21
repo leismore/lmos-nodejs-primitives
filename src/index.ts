@@ -2,7 +2,7 @@
  * Define examples of each primitive value in JavaScript
  */
 
-import {EOL} from 'os';
+import {EOL} from 'node:os';
 
 // Null
 const NULL = null;
