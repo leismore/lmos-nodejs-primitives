@@ -19,7 +19,7 @@ const INTEGER          =  42;
 const INTEGER_NEGATIVE = -42;
 const FLOAT            =  3.14;
 const FLOAT_NEGATIVE   = -3.14;
-const ZERO             = 0;
+const ZERO             =  0;
 const ZERO_NEGATIVE    = -0;
 
 // BigInt
