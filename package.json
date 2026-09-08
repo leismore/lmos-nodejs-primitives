@@ -1,6 +1,6 @@
 {
   "name": "@leismore/lmos-nodejs-primitives",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "description": "Examples of all primitive values in JavaScript. Defined for writing unit test.",
   "keywords": [
     "JavaScript",
@@ -28,9 +28,9 @@
   },
   "license": "MIT",
   "author": {
-    "name": "Kyle Chine",
-    "url": "https://kyle.chine.leismore.org",
-    "email": "kyle.chine@leismore.co"
+    "name": "Kyle Chinn",
+    "url": "https://kyle.chinn.leismore.org",
+    "email": "kyle.chinn@leismore.co"
   },
   "type": "module",
   "main": "dist/src/index.js",
